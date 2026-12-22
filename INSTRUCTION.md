@@ -13,3 +13,4 @@ kubectl apply -f .infrastructure/namespace.yml
 kubectl apply -f .infrastructure/busybox.yml
 kubectl apply -f .infrastructure/todoapp-pod.yml
 kubectl apply -f .infrastructure/todoapp-service.yml
+
